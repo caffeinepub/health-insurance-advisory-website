@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no methods or state; backend is unused as all content is static client-side.",
+  "feature_evidence.json": "Feature evidence report documenting the update to the ServicesSection h2 heading to display 'Your personal insurance guide Datta Kulkarni'.",
+  "frontend-file-summaries.txt": "Text file containing JSON-formatted summaries of all frontend source files including components, styles, and hooks.",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system defining light and dark theme variables for a warm, earthy design palette.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the health insurance advisory website.",
+  "frontend/src/App.tsx": "Root React component that composes all page sections (Hero, Education, Services, Contact, Footer) in a single-page layout.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with phone and WhatsApp cards displaying number 9742911823, email kulkarnisvt@gmail.com, and availability information.",
+  "frontend/src/components/EducationSection.tsx": "Educational section with four cards explaining health insurance basics (what, why, who, how) in simple, accessible language.",
+  "frontend/src/components/Footer.tsx": "Footer with copyright notice, Caffeine.ai attribution with UTM tracking, and insurance disclaimer text.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with headline, value proposition, and prominent phone/WhatsApp CTA buttons over a background image with gradient overlay.",
+  "frontend/src/components/ServicesSection.tsx": "Two-column services section with intro text featuring heading 'Your personal insurance guide Datta Kulkarni' and an eight-item checklist of advisor services.",
+  "frontend/src/hooks/useActor.ts": "React hook for managing ICP actor instances with Internet Identity authentication, handling actor creation and query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication on ICP, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file indicating no backend query methods are needed since all content is static and client-side rendered.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a warm, earthy color palette (terracotta/coral primary, sage green accent) for both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient and InternetIdentityProvider wrappers around the main App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom OKLCH color system, typography, container queries, animations, and custom font families (Inter, Cal Sans).",
+  "project_state.json": "Project metadata defining a health insurance advisory website with features including hero section, educational content, contact options (phone/WhatsApp/email), services section, and warm professional design theme."
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-21T10:38:10.682Z",
+  "summary": "The diff demonstrates successful implementation of REQ-15. The ServicesSection.tsx file shows the h2 heading has been updated to display exactly 'Your personal insurance guide Datta Kulkarni' as requested. The component structure and styling remain unchanged, with only the heading text modified. The file summary also confirms this change. No missing requirements or hallucinated features were detected.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.95,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/ServicesSection.tsx",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Add personal tagline to services section heading",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Update the h2 heading element at XPath /html[1]/body[1]/div[1]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/h2[1] in the ServicesSection component to display the text 'Your personal insurance guide Datta Kulkarni'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "add \"Your personal insurance guide Datta Kulkarni\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "The h2 element at the specified XPath displays exactly 'Your personal insurance guide Datta Kulkarni'",
+        "The heading retains its existing styling and position in the services section",
+        "No other content in the services section is modified"
+      ]
+    }
+  ],
+  "constraints": [
+    "Only modify the specific h2 element identified by the provided XPath",
+    "Do not change any other elements in the ServicesSection component"
+  ],
+  "nonGoals": [
+    "Adding new sections or components",
+    "Modifying the layout or styling of the services section",
+    "Changing contact information or other page content"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all sections of the health insurance advisory website in a single-page layout.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with attention-grabbing headline, value proposition, and prominent phone/WhatsApp contact buttons (updated to phone number 9742911823) over the generated background image.",
+  "frontend/src/components/EducationSection.tsx": "Educational content section explaining health insurance basics in simple, accessible language with four key concept cards (fixed apostrophe parsing errors by replacing contractions).",
+  "frontend/src/components/ServicesSection.tsx": "Services section featuring a two-column layout with an introductory text on the left (heading updated to \"Your personal insurance guide Datta Kulkarni\") and a comprehensive checklist of eight ways the advisor helps clients with health insurance on the right.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with phone and WhatsApp cards displaying phone number 9742911823, plus additional contact information including email kulkarnisvt@gmail.com and availability details.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright, Caffeine.ai attribution with UTM tracking, and disclaimer text.",
+  "frontend/src/index.css": "Global styles with warm, earthy OKLCH color palette (terracotta, sage green, cream) designed to convey trust and approachability.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom font families, warm shadow utilities, and extended design tokens matching the earthy color scheme.",
+  "frontend/src/hooks/useQueries.ts": "Empty hooks file as the backend has no methods and all content is static client-side."
+}

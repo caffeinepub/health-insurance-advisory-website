@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 13,
+  "summary": "Health insurance advisory website designed to educate and attract people with no prior knowledge, encouraging contact via phone and WhatsApp",
+  "architectural_notes": [
+    "Website should be mobile-responsive for easy WhatsApp access",
+    "Design should prioritize user engagement and clear call-to-action buttons",
+    "Content should be beginner-friendly with simple explanations"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-an-attention-grabbing-hero-section-with-a-clear-value-proposition-targeting-people-with-no-health-insurance-knowledge-emphasizing-simplified-guidance-and-expert-advisory-services",
+      "title": "Create an attention-grabbing hero section with a clear value proposition targeting people with no health insurance knowledge, emphasizing simplified guidance and expert advisory services",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-educational-content-section-explaining-health-insurance-basics-in-simple-accessible-language-for-people-with-no-prior-knowledge",
+      "title": "Add educational content section explaining health insurance basics in simple, accessible language for people with no prior knowledge",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-prominent-phone-number-contact-option-that-is-visible-and-clickable-formatted-as-a-clickable-tel-link-for-mobile-devices",
+      "title": "Implement prominent phone number contact option that is visible and clickable, formatted as a clickable tel: link for mobile devices",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-services-section-describing-advisory-offerings-for-anyone-seeking-health-insurance-highlighting-personalized-guidance-and-comprehensive-coverage-options",
+      "title": "Create services section describing advisory offerings for anyone seeking health insurance, highlighting personalized guidance and comprehensive coverage options",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-trustworthy-and-professional-visual-design-theme-with-warm-approachable-colors-that-inspire-confidence-and-encourage-engagement-avoiding-typical-blue-and-purple-schemes",
+      "title": "Apply a modern, trustworthy, and professional visual design theme with warm, approachable colors that inspire confidence and encourage engagement, avoiding typical blue and purple schemes",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-hero-background-image-and-advisor-profile-photo-as-static-assets-from-frontend-public-assets-generated-directory",
+      "title": "Render generated hero background image and advisor profile photo as static assets from frontend/public/assets/generated directory",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-email-address-link-in-the-contact-section-to-dattakulkarni823-gmail-com-modifying-both-the-display-text-and-the-mailto-href-attribute-for-the-selected-anchor-element-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-1-div-3-div-1-div-1-div-1-a-1",
+      "title": "Update the email address link in the contact section to dattakulkarni823@gmail.com, modifying both the display text and the mailto: href attribute for the selected anchor element at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1]",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-phone-number-display-text-and-tel-link-href-to-9742911823-for-the-phone-contact-card-anchor-element-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-1-div-2-div-1-div-1-a-1",
+      "title": "Update the phone number display text and tel: link href to 9742911823 for the phone contact card anchor element at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[2]/div[1]/div[1]/a[1]",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-whatsapp-contact-link-to-use-phone-number-9742911823-for-the-whatsapp-anchor-element-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-1-div-2-div-2-div-1-a-1",
+      "title": "Update the WhatsApp contact link to use phone number 9742911823 for the WhatsApp anchor element at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[2]/div[2]/div[1]/a[1]",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-phone-number-in-the-call-now-button-anchor-element-at-xpath-html-1-body-1-div-1-div-1-section-1-div-2-div-1-div-2-a-1-to-9742911823-modifying-both-the-display-text-and-the-tel-href-attribute",
+      "title": "Update the phone number in the Call Now button (anchor element at XPath /html[1]/body[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[2]/a[1]) to 9742911823, modifying both the display text and the tel: href attribute",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-phone-number-in-the-whatsapp-button-anchor-element-at-xpath-html-1-body-1-div-1-div-1-section-1-div-2-div-1-div-2-a-2-to-9742911823-modifying-the-whatsapp-api-url-to-use-this-phone-number",
+      "title": "Update the phone number in the WhatsApp button (anchor element at XPath /html[1]/body[1]/div[1]/div[1]/section[1]/div[2]/div[1]/div[2]/a[2]) to 9742911823, modifying the WhatsApp API URL to use this phone number",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-image-element-at-xpath-html-1-body-1-div-1-div-1-section-3-div-1-div-1-div-1-div-1-div-1-div-1-img-1-completely-from-the-services-section-including-its-parent-container-if-it-becomes-empty",
+      "title": "Remove the image element at XPath /html[1]/body[1]/div[1]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/img[1] completely from the services section, including its parent container if it becomes empty",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-email-address-link-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-1-div-3-div-1-div-1-div-1-a-1-to-kulkarnisvt-gmail-com-modifying-both-the-display-text-and-the-mailto-href-attribute",
+      "title": "Update the email address link at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/a[1] to kulkarnisvt@gmail.com, modifying both the display text and the mailto: href attribute",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-h2-heading-element-at-xpath-html-1-body-1-div-1-div-1-section-3-div-1-div-1-div-1-div-1-div-1-h2-1-in-the-servicessection-component-to-display-the-text-your-personal-insurance-guide-datta-kulkarni",
+      "title": "Update the h2 heading element at XPath /html[1]/body[1]/div[1]/div[1]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/h2[1] in the ServicesSection component to display the text 'Your personal insurance guide Datta Kulkarni'",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create attention-grabbing landing page design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add educational content explaining health insurance basics",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement phone number and WhatsApp contact options",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create service offering section highlighting advisory services",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Implement WhatsApp contact button with direct link that opens WhatsApp chat, prominently placed alongside phone contact option",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Remove hero background image completely",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Update email address to kulkarnisvt@gmail.com in contact section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Add text \"Your personal insurance guide Datta Kulkarni\" to the website",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Health Insurance Advisory Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
